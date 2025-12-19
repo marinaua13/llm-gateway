@@ -1,0 +1,1 @@
+# Clients are loaded via autodiscover_clients() to keep OCP strict.
